@@ -1,0 +1,25 @@
+# VoxCPM2 podcast script
+# voice: describe the speaker in natural language — VoxCPM2 generates it on the first chunk,
+#        then clones that voice for all subsequent chunks of the same speaker.
+
+speakers:
+  host:
+    voice: "mature male voice, calm and professional broadcaster, deep resonant tone"
+  guest:
+    voice: "young female voice, warm and energetic, slightly faster paced"
+
+script:
+  - speaker: host
+    text: "សួស្តីអ្នកស្ដាប់ទាំងអស់គ្នា។ ស្វាគមន៍មកកាន់កម្មវិធីរបស់យើង។ ថ្ងៃនេះ យើងនឹងពិភាក្សាអំពីបច្ចេកវិទ្យាបញ្ញាសិប្បនិម្មិត និងការអភិវឌ្ឍន៍ AI នៅក្នុងប្រទេសកម្ពុជា។"
+
+  - speaker: guest
+    text: "អរគុណ។ វាជាកិត្តិយសសម្រាប់ខ្ញុំ ក្នុងការមកចែករំលែកបទពិសោធន៍ជាមួយអ្នកស្ដាប់ទាំងអស់គ្នា។ ខ្ញុំធ្វើការស្រាវជ្រាវ AI ជាច្រើនឆ្នាំហើយ។"
+
+  - speaker: host
+    text: "ល្អណាស់។ ចូរប្រាប់យើងអំពីស្ថានភាព AI នៅកម្ពុជា ក្នុងពេលបច្ចុប្បន្ននេះ។"
+
+  - speaker: guest
+    text: "AI កំពុងរីករាលដាលយ៉ាងលឿននៅក្នុងប្រទេសយើង។ ពិសេសសម្រាប់ផ្នែកកសិកម្ម អប់រំ និងសេដ្ឋកិច្ច ។ យើងមានក្រុមអ្នកស្រាវជ្រាវក្មេងៗជាច្រើននាក់ ដែលកំពុងធ្វើការយ៉ាងខ្លាំងក្លា ។"
+
+  - speaker: host
+    text: "ពិតជាគួរឱ្យរំភើបណាស់។ អរគុណ ចំពោះការចែករំលែករបស់អ្នក ។ យើងនឹងបន្តការសន្ទនានេះ បន្ទាប់ពីការផ្អាក ។"

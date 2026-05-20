@@ -1,12 +1,12 @@
 ---
-title: VoxCPM2 Khmer TTS 
+title: KOOMPI TTS
 emoji: 🎙️
-colorFrom: blue
-colorTo: purple
+colorFrom: green
+colorTo: green
 sdk: gradio
-sdk_version: "5"
+sdk_version: "5.50.0"
 app_file: app.py
 pinned: false
 license: apache-2.0
-hardware: zero-gpu
+hardware: cpu-basic
 ---
